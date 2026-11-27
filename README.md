@@ -52,3 +52,7 @@ Este case de portfólio usa pedidos, produtos, clientes e integrações simulado
 ## Crédito
 
 Desenvolvido por LMX Soluções Digitais/Segundo Almeida.
+
+## Acesso público
+
+[arremateflow.netlify.app](https://arremateflow.netlify.app/)
