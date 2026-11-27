@@ -1,0 +1,8 @@
+name = "arremate-db-api"
+main = "db-api.ts"
+compatibility_date = "2026-11-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "arremate-db"
+database_id = "aab5a927-223c-4d0e-9c88-b62bd625bba2"
